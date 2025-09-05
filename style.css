@@ -1,0 +1,100 @@
+/* Estilo musical vibrante */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #ff4081, #7c4dff);
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    text-align: center;
+}
+
+header {
+    padding: 40px;
+    background: rgba(0,0,0,0.6);
+    border-bottom: 4px solid #ffeb3b;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 6px black;
+}
+
+p {
+    font-size: 1.2rem;
+}
+
+/* Menú de navegación */
+nav {
+    background: #ffeb3b;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff4081;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.card {
+    background: rgba(0,0,0,0.6);
+    border-radius: 15px;
+    margin: 20px;
+    padding: 20px;
+    max-width: 700px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.5);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card h2 {
+    font-size: 2rem;
+    color: #ffeb3b;
+    margin-bottom: 15px;
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    border: 4px solid #ffeb3b;
+}
+
+footer {
+    background: rgba(0,0,0,0.8);
+    padding: 20px;
+    font-size: 1rem;
+    margin-top: 40px;
+}
